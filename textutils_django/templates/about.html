@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - TextUtils</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        body {
+            background: linear-gradient(180deg, #eef5ff 0%, #ffffff 55%, #f8f9fa 100%);
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #0d6efd 0%, #6610f2 100%);
+            border-radius: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary bg-dark" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Text_Utils</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="/home/">Home</a>
+                    </li>
+
+                    <li><a href="https://www.youtube.com/watch?v=ES-bdt0KUZg&list=PLu0W_9lII9ah7DDtYtflgwMwpT3xmjXY9&index=8"
+                            class="btn btn-secondary" style="margin-left: 25px;" target="_blank">
+                            Django Full Course
+                        </a></li>
+
+
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    
+    <main class="container py-5">
+        <section class="hero text-center mb-5 p-5 rounded-4 shadow-sm text-white" style="background: linear-gradient(135deg, #0d6efd 0%, #6610f2 100%);">
+            <div class="container">
+                <h1 class="display-5 fw-bold">{{app_name}}</h1>
+                <p class="fs-5 mt-3">A modern Django app for text processing tools like word counting, case conversion, and text cleanup.</p>
+                <a href="/home/" class="btn btn-light btn-lg mt-3">Try the tools</a>
+            </div>
+        </section>
+
+        <section class="row g-4 mb-5">
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-body">
+                        <h2 class="card-title text-primary">What we offer</h2>
+                        <p class="card-text">TextUtils makes it easy to edit and analyze text in your browser. Use it to transform text, clean spaces, and count words instantly.</p>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">Fast text analysis</li>
+                            <li class="list-group-item">Case conversion tools</li>
+                            <li class="list-group-item">Clean and responsive interface</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm border-0 bg-light">
+                    <div class="card-body">
+                        <h2 class="card-title text-primary">Why TextUtils</h2>
+                        <p class="card-text">Built with Django and Bootstrap, this app gives you a polished layout and powerful text utilities that are easy to use.</p>
+                        <div class="row row-cols-1 g-3">
+                            <div class="col"><span class="badge bg-primary">Clean UI</span> Easy to read and use.</div>
+                            <div class="col"><span class="badge bg-primary">Responsive</span> Works on desktop and mobile.</div>
+                            <div class="col"><span class="badge bg-primary">Simple</span> One-click text tools.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="row row-cols-1 row-cols-md-3 g-4 mb-5">
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Text Analysis</h5>
+                        <p class="card-text">Count words, characters, and understand your text with a single click.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Formatting</h5>
+                        <p class="card-text">Convert text to uppercase, lowercase, or title case quickly and accurately.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Cleaner output</h5>
+                        <p class="card-text">Remove extra spaces and make your text neat before copying or sharing.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="text-center">
+            <h3 class="text-primary">Ready to improve your text workflow?</h3>
+            <p class="text-muted">Head back to the Home page and start using TextUtils today.</p>
+            <a href="/home/" class="btn btn-primary btn-lg">Go to Home</a>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 TextUtils. Built with Django and Bootstrap.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-NhFzLP6+3nD5Gqj4kQmjUoG0KZsQWNOwEem6ngIRk8BOzF+2xAl/ywZ7wb84tsoi" crossorigin="anonymous"></script>
+</body>
+
+</html>
