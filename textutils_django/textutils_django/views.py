@@ -14,11 +14,11 @@ def about(request):
 
 def analyze(request):
 
-    djtext = request.GET.get('text') or 'Default'
-    caseoption = request.GET.get('caseoption') or 'off'
-    puncttuation = request.GET.get('punctuation') or 'off'
-    extraspaces = request.GET.get('extraspaces') or 'off'
-    charcount = request.GET.get('charcount') or 'off'
+    djtext = request.POST.get('text') or 'Default'
+    caseoption = request.POST.get('caseoption') or 'off'
+    puncttuation = request.POST.get('punctuation') or 'off'
+    extraspaces = request.POST.get('extraspaces') or 'off'
+    charcount = request.POST.get('charcount') or 'off'
 
     analyzed_text = djtext
     FN_analyzed_text = ''

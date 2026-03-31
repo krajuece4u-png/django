@@ -40,14 +40,14 @@
             </div>
         </div>
     </nav>
-    <br>
-    <h4>This is the Home page of the text util page. Well Come to text util.</h4>
+  
+    <div class="alert alert-success" role="alert">
+  This is the Home page of the text util page. Well Come to text util.
+</div>
 
-
-
-    <form class="mb-3 w-76 mx-auto" action="/analyze/" method="get">
-        <label for="exampleFormControlTextarea1" class="form-label">Example textarea</label>
-        <textarea name="text" class="form-control" id="exampleFormControlTextarea1" rows="3"
+    <form class="mb-3 w-75 mx-auto" action="/analyze/" method="post">{% csrf_token %}
+        <label for="exampleFormControlTextarea1" class="form-label">Enter your text here:</label>
+        <textarea name="text" class="form-control" id="exampleFormControlTextarea1" rows="9"
             placeholder="Enter your text Here"></textarea>
         <br>
         <!-- <a class="btn btn-primary" href="#" role="button" >UPPERCASE</a> -->
